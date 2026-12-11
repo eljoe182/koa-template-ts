@@ -48,14 +48,14 @@
     "koa-logger": "3.2.1",
     "koa-router": "12.0.0",
     "koa2-cors": "2.0.6",
-    "mongodb": "5.8.1",
+    "mongodb": "7.9.0",
     "node-dependency-injection": "3.1.0",
     "ts-node": "10.9.1",
     "tsconfig-paths": "4.2.0",
     "tsconfig-paths-jest": "0.0.1",
     "typescript": "5.1.6",
     "winston": "3.10.0",
-    "zod": "3.22.3"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@commitlint/cli": "17.7.1",
